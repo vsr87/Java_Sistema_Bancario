@@ -1,0 +1,46 @@
+-> Classe é um conceito, o objeto é uma instância deste conceito
+
+-> Elementos de um objeto:
+    – Identidade (identificação única)
+    – Estado (os valores armazenados)
+    – Interface (como se comunicar com ele)
+    – Comportamento (operações que pode executar)
+
+-> Os elementos de um tipo primitivo (valores): char, int, boolean...
+-> Os elementos de um tipo referência são (referências para) objetos: classes (String tbm), interfaces, array
+
+-> String é uma classe
+    - String é uma classe e as variáveis do tipo String armazenam referências para objetos String
+
+-> Métodos = funções
+
+-> Função (métodos) em java:
+    public (tipo do retorno) (nome da funcao) (parametro)
+
+    - void se não tiver retorno
+    - parametro pode ser vazio
+
+-> Método Overloading: Métodos com mesmo nome e diferentes listas de argumentos
+    ex:
+        public Conta (String numero, double saldo) {
+            this.numero = numero;
+            this.saldo = saldo;
+        }
+        public Conta (String numero) {
+            this(numero, 0.0);      // chama o outro construtor da classe
+        }
+
+-> Construtores: método especial nas classes que será responsável por inicializar os atributos dos objetos que criaremos
+-> Caso não seja definido um construtor, um construtor implícito default será fornecido inicializando os atributos com seus valores default:
+    - Valores default para atributos
+        n = 0 para int, double, etc.
+        n = false para boolean
+        n = null para tipos referência
+
+-> A palavra reservada 'this' representa uma referência para o objeto em execução
+
+-> Variáveis e métodos estáticos: uso do termo 'static'
+    - Métodos estáticos só acessam váriáveis e outros métodos estáticos
+
+-> Variáveis e métodos de instância: uso do termo 'private'
+    - Acessados só dentro da classe

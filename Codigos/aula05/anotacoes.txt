@@ -1,0 +1,35 @@
+--> static final: variável única para todos os objetos e com valor que não muda
+--> static: variável única para todos os objetos e com valor que pode mudar
+
+-- Classe abstract:
+
+--> não permitem que objetos sejam criados com seu tipo, usando a palavra reservada "new"
+
+-> Uso de protected:
+    -Para que o método não seja acessível ao público geral, mas seja acessível e modificável pelas subclasses
+    -Ver implementação nos slides
+
+==================================================================================
+
+--> Interface:
+    - Todos os métodos são public e abstract por default 
+    - Não se definem atributos nem construtores
+    - Não podem ter atributos de instância, apenas constantes public static final
+    - Não podem ser instanciadas
+
+    -Information Hiding: A habilidade em “esconder” de forma segura dados e métodos de uma classe dentro da “cápsula” da classe, 
+    impedindo acesso de usuários não confiáveis é conhecida como information hiding
+
+==================================================================================
+
+--> Diferenças:
+
+- Classes (abstratas)
+ - Agrupa objetos com implementações compartilhadas
+ - Define novas classes através de herança (simples) de código
+ - Uma classe pode ter apenas uma como superclasse
+
+- Interfaces
+  - Agrupa objetos com implementações diferentes
+  - Define novas interfaces através de herança (múltipla) de assinaturas
+  - Uma classe pode ter várias como supertipo

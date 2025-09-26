@@ -1,0 +1,32 @@
+--> Exceptions
+    - objetos de classes derivadas da superclasse Exception
+    - Todos os tipos de exceções levantadas no corpo de um método devem ser declaradas na sua assinatura
+    - Forma Geral:
+        try {
+        ...
+        } catch (E1 e1) {
+
+        ...
+        } catch (En en) {
+
+        ...
+        } finally {
+        ...
+        }
+
+    - Métodos abstratos e interface devem declarar na assinatura dos seus métodos 
+    quais exceções (erros) os métodos (serviços) podem levantar (gerar)
+
+
+--> Generics x Object
+
+- Eraure:
+    - Java implementa métodos e classes genéricas da seguinte forma substitui os tipos genéricos por tipos que sejam de uma superclasse que
+     contenha todas as candidatas a serem usadas realiza o casting de tipos (quando necessário) implicitamente 
+
+- Generics considera a palavra-chave extends tanto para denotar classes que herdam superclasses quando para classes que implementam uma interface
+
+- Se o tipo genérico deve implementar a interface Comparable, é possível usar o método compareTo do tipo genérico 
+    - o que não seria possível utilizando Object
+- Além disto, Generics realiza o casting implicito do tipo de retorno onde o método foi invocado
+

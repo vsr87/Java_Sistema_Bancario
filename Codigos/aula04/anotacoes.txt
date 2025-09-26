@@ -1,0 +1,23 @@
+--> Verificação Dinâmica de Tipos 
+
+- Casts e instanceof:
+ 
+ - ((Tipo) variável)
+ - variável instanceof Tipo
+ - O tipo de variável deve ser supertipo de Tipo
+ - deve haver uma relação de hierarquia
+
+- Casts geram exceções quando instanceof retorna false
+
+ex: 
+    Conta c = this.procurar(”567-8");
+    if (c instanceof Poupanca)
+    ((Poupanca) c).renderJuros(0.01);
+    else
+    ((Poupanca) c).renderJuros(0.01);
+
+ex que não compila:
+    Conta c = this.procurar(”567-8");
+    if (c instanceof Poupanca)
+    c.renderJuros(0.01);
+    else

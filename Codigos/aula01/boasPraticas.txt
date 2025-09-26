@@ -1,0 +1,4 @@
+-> Não usar preposições no nome das variáveis
+
+-> Não usar public para declarar variáveis
+

@@ -1,0 +1,77 @@
+--> Herança
+
+- necessidade de extender classes
+
+- alterar classes já existentes e adicionar propriedades ou comportamentos para representar outra classe de objetos
+
+- criar uma hierarquia de classes que “herdam” propriedades e comportamentos de outra classe e
+definem novas propriedades e comportamentos
+
+- a descrição da superclasse pode ser usada para definir a subclasse
+
+- algumas operações da superclasse podem ser redefinidas na subclasse
+
+============================================================================================
+
+--> Subclasses
+
+- Comportamento: objetos da subclasse comportam-se como os objetos da superclasse
+
+- Substituição: objetos da subclasse podem ser usados no lugar de objetos da superclasse
+
+- Construtores da superclasse não são herdados, mas devem ser utilizados (via super)
+
+- subclasse extends superclasse
+
+- Atributos e métodos privados são herdados, mas não podem ser acessados diretamente
+
+
+=================================================================================
+
+--> Aliasing
+
+- Mais de uma variável armazenando a mesma referência para um dado objeto
+
+ex:
+
+Conta a = new Conta("123-4",34);
+Conta b;
+b = a;
+b.creditar(100);
+System.out.println(a.getSaldo());
+
+- Assim, qualquer efeito via b é refletido via a
+
+
+=================================================================================
+
+--> Passagem de parâmetro
+
+- Em Java, a passagem de parâmetro é sempre por valor
+- Variáveis referência armazenam a referência, não o objeto!
+
+Ex:
+
+public class PassagemPorValor {
+    public void incrementa(int x){
+        x = x + 1;
+        System.out.println(x);
+    }
+}
+
+PassagemPorValor p;
+p = new PassagemPorValor();
+int y = 1;
+System.out.println(y);
+p.incrementa(y);
+System.out.println(y);
+
+- Não altera o valor de y pois "p.incrementa(y);" não retorna um valor como "y = p.incrementa(y);" (onde a função incrementa seria "int incrementa" com return)
+- Para alterar o valor, teria que fazer:
+
+public class PassagemPorValor {
+    public int incrementa(int x){
+        x = x + 1;
+        return x;
+    }
+}
